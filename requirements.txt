@@ -4,3 +4,4 @@ python-dotenv
 google-cloud-storage
 google-cloud-bigquery
 pyarrow
+dbt-bigquery
